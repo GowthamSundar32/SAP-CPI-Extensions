@@ -67,3 +67,8 @@ Findings are in `docs/appendix-a-sap-api.md`. `spike/capture.js` stays in the re
 * **Writes real data.** Saving changes the schema in your tenant immediately. Test on a trial or test tenant first. A tiny race remains between the "has it changed?" check and the save, because SAP offers no version token.
 * **This is not a formal security audit or penetration test.**
 * `spike/capture.js` is a helper for developers. It redacts auth/CSRF header values, but its *output* can contain schema content, tenant names and user emails: never share that output publicly.
+
+
+### Images
+<img width="1712" height="868" alt="image" src="https://github.com/user-attachments/assets/adcfa9e6-a491-4aa8-8b1e-121d85a20705" />
+
