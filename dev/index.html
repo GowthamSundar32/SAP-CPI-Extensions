@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XSD Schema Editor: dev harness</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 60ch; margin: 3rem auto; padding: 0 1rem; color: #1d2d3e; }
+  button { font: inherit; padding: .4rem .9rem; margin-right: .5rem; }
+</style>
+</head>
+<body>
+  <h1>XSD Schema Editor: dev harness</h1>
+  <p>Runs the real editor against a local file or the built-in sample, with no SAP tenant. "Save" downloads the edited file.</p>
+  <button id="sample">Open sample schema</button>
+  <button id="file">Open an .xsd file…</button>
+  <div id="mount"></div>
+  <script src="dev.js"></script>
+</body>
+</html>

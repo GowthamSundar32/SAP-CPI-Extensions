@@ -1,0 +1,19 @@
+{
+  "name": "xsd-schema-editor-sap-is",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Graphical XSD editor for SAP Integration Suite (browser extension)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "esbuild": "^0.28.2",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.5.4",
+    "vitest": "^5.0.5"
+  }
+}

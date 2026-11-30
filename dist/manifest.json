@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "XSD Schema Editor for SAP Integration Suite",
+  "version": "0.1.0",
+  "description": "View and edit XSD schemas in SAP Integration Suite with a graphical editor.",
+  "minimum_chrome_version": "110",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.integrationsuite.cloud.sap/*",
+        "https://*.hana.ondemand.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open a local XSD file in the schema editor"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
